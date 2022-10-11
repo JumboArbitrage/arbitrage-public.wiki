@@ -1,4 +1,4 @@
-# JumboArbitrage Docs (English Version)
+# JumboArbitrage Docs
 ## 1. Commit Rules:
 - First, create a new branch from dev and push this branch to the repository.
 - After your part of work, merge your temporary branch to dev (you can certainly create merge requests).
