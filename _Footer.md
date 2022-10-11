@@ -1,7 +1,5 @@
 # JumboArbitrage Docs Index
-## 1. Commit Rules:
-
-## 2. Documentation Guidelines:
+## 1. Documentation Guidelines:
 ### 1. sdk
 #### 1. TradeInit
 ##### 1.1 browser version:
@@ -11,3 +9,4 @@
 ##### 2.2 client:
 ### 2.  [gelato-uniswap](https://github.com/gelatodigital/gelato-uniswap) / [gelato-network](https://github.com/gelatodigital/gelato-network)
 ### 3. Uniswap sdk 
+## 2. Commit Rules:
