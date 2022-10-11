@@ -1,5 +1,5 @@
-# 1. Documentation Guidelines:
-## 1. sdk
+# 1. Guidelines:
+## 1. SDK
 ### 1. TradeInit
 #### 1.1 browser version:
 - Download [Web Server for Chrome](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb), copy the local project and run it as its notes.
