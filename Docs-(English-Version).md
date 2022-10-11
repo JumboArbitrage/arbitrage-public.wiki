@@ -1,8 +1,4 @@
-# 1. Commit Rules:
-- First, create a new branch from dev and push this branch to the repository.
-- After your part of work, merge your temporary branch to dev (you can certainly create merge requests).
-- The released version is on the main branch.
-# 2. Documentation Guidelines:
+# 1. Documentation Guidelines:
 ## 1. sdk
 ### 1. TradeInit
 #### 1.1 browser version:
@@ -50,3 +46,7 @@ go run listener.go Decodetxdata.go func1.go func2.go utils.go
 - You can think of it as a Dollar Cost Averaging Dapp built on Uniswap.
 ## 3. Uniswap sdk 
 (to be updated...)
+# 2. Commit Rules:
+- First, create a new branch from dev and push this branch to the repository.
+- After your part of work, merge your temporary branch to dev (you can certainly create merge requests).
+- The released version is on the main branch.
