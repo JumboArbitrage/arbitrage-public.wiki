@@ -1,3 +1,8 @@
+> Current status note: this page preserves the original wiki documentation for
+> historical context. For the current public-safe workflow, use the Docker-based
+> pages in this wiki and the repository README. Some commands below describe the
+> original prototype and are not the recommended default entrypoints anymore.
+
 # 1. Guidelines:
 ## 1. SDK
 ### 1. TradeInit
